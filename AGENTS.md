@@ -71,8 +71,5 @@ make install          # asks for a folder (default ~/.local/bin); run without su
 quick-access-remap    # start
 ```
 
-Early release. Not yet confirmed on hardware:
-
-- the kernel verifier accepting the filter with only `cap_bpf` and `cap_perfmon`
-- which report ID the puck really sends, and that Steam stops seeing the button
-- two controllers at once, and Bluetooth
+Early release. Works on hardware with one controller through the puck, mapped to F12.
+Not yet tested: wired, Bluetooth, two controllers at once.

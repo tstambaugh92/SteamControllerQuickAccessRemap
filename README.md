@@ -12,9 +12,9 @@ It remaps that one button and nothing else. It sits in the system tray, where yo
 can change the key or quit. Quit, and the button goes back to normal.
 
 **Status:** early release, built for my own machine: Arch, KDE Plasma, Wayland.
-Other setups may work, but I haven't tried them. Wired, wireless puck and Bluetooth
-connections, and several controllers at once, are all meant to work, but have not
-all been tested.
+It works there with the wireless puck and the default F12. Wired, Bluetooth and
+several controllers at once are supported in the code but not tested yet, and
+neither are other desktops.
 
 ## Requirements
 
