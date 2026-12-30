@@ -1,4 +1,3 @@
-// SPDX-License-Identifier: GPL-2.0-only
 // Tray icon, key listener and virtual keyboard. Runs unprivileged; the helper
 // process does the part that needs capabilities.
 #include <QApplication>

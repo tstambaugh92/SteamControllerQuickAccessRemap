@@ -1,4 +1,3 @@
-// SPDX-License-Identifier: GPL-2.0-only
 // Privileged half (cap_bpf + cap_perfmon). Attaches the QAM filter to every Steam
 // Controller interface and prints one event per line on stdout:
 //   down | up        button state, combined over all controllers
