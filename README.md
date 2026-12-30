@@ -95,4 +95,4 @@ short. These are the parts worth pretending to read:
 
 ## License
 
-GPL-2.0-only.
+Do whatever you want; no warranty granted, no liability accepted for use.
