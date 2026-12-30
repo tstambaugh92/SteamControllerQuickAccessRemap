@@ -97,7 +97,6 @@ short. These are the parts worth pretending to read:
 
 Do whatever you want; no warranty granted, no liability accepted for use.
 
-Fuck ass Claude said I needed a license for this one part, so here:
-[`src/qam.bpf.c`](src/qam.bpf.c), and only that file, is
-[GPL-2.0-only](LICENSES/GPL-2.0-only.txt), because the kernel refuses to load the
-filter without a GPL-compatible license.
+Fuck ass Claude said I needed a license for this one part, so here: the kernel only
+loads filters that say they're GPL, so [`src/qam.bpf.c`](src/qam.bpf.c) is also
+available under [GPL-2.0](LICENSES/GPL-2.0-only.txt), if you'd rather have that.

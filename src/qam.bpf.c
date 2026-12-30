@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-only
+// Do whatever you want (see README.md) or, at your option, GPL-2.0-only.
 // Hides the Steam Controller's QAM button from everything above the kernel HID
 // core and reports its presses to the helper. See AGENTS.md for the protocol.
 #include <linux/bpf.h>
