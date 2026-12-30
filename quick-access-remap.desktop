@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Quick Access Remap
+Comment=Turn the Steam Controller Quick Access button into a keyboard key
+Exec=quick-access-remap
+Icon=input-gamepad
+Categories=Utility;
